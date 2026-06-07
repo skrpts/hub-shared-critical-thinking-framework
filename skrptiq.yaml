@@ -1,9 +1,9 @@
 # --- Identity ---
-id: "ab0707f3-6066-4526-ace0-587e03cab18e"
+id: "88fb485b-20b2-4023-9e9e-3c5de059e5cc"
 name: "critical-thinking-framework"
 display_name: "Critical Thinking Framework"
 description: "Framework for evaluating arguments and reasoning in academic writing"
-version: "1.0.0"
+version: "1.0.1"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
