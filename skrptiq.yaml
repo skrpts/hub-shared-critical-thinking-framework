@@ -3,7 +3,7 @@ id: "88fb485b-20b2-4023-9e9e-3c5de059e5cc"
 name: "critical-thinking-framework"
 display_name: "Critical Thinking Framework"
 description: "Framework for evaluating arguments and reasoning in academic writing"
-version: "1.0.1"
+version: "1.0.2"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
@@ -14,6 +14,8 @@ category: "shared"
 tags:
   - "shared"
   - "source"
+dependencies: []
+
 contents:
   skills: 0
   prompts: 0
